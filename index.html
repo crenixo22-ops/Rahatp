@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RAHAT | SpinoSync Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;650;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary">
+      <a class="brand magnetic" href="#top" aria-label="RAHAT home">RAHAT</a>
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a class="magnetic" href="#work">Work</a>
+        <a class="magnetic" href="#skills">Skills</a>
+        <a class="magnetic" href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="sound-toggle magnetic" type="button" aria-pressed="true" aria-label="Toggle sound effects"><span></span></button>
+        <a class="youtube-link magnetic" href="https://www.youtube.com/@SpinoSync" target="_blank" rel="noopener noreferrer" aria-label="Visit SpinoSync on YouTube">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19a2.62 2.62 0 0 0-1.84-1.86C18.12 4.9 12 4.9 12 4.9s-6.12 0-7.74.43a2.62 2.62 0 0 0-1.84 1.86A27.25 27.25 0 0 0 2 12a27.25 27.25 0 0 0 .42 4.81 2.62 2.62 0 0 0 1.84 1.86c1.62.43 7.74.43 7.74.43s6.12 0 7.74-.43a2.62 2.62 0 0 0 1.84-1.86A27.25 27.25 0 0 0 22 12a27.25 27.25 0 0 0-.42-4.81Z"></path><path class="play" d="M10 15.05v-6.1L15.3 12 10 15.05Z"></path></svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="scroll-hero" aria-label="Animated introduction">
+        <div class="hero-sticky">
+          <canvas id="heroCanvas" width="640" height="432" aria-label="Scroll animated anime character scene"></canvas>
+          <div class="scanlines" aria-hidden="true"></div>
+          <div class="vignette"></div>
+          <div class="hero-copy">
+            <p class="eyebrow reveal-text">Video Editor / Content Creator / AI Expert</p>
+            <h1 class="hero-title" data-text="RAHAT">RAHAT</h1>
+            <p class="intro">16 years old, building sharp anime edits, creator-focused visuals, and AI-powered content under SpinoSync.</p>
+            <div class="hero-actions">
+              <a class="primary-action magnetic" href="#work">View Work</a>
+              <a class="icon-action magnetic" href="https://www.youtube.com/@SpinoSync" target="_blank" rel="noopener noreferrer" aria-label="Open SpinoSync YouTube channel">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19a2.62 2.62 0 0 0-1.84-1.86C18.12 4.9 12 4.9 12 4.9s-6.12 0-7.74.43a2.62 2.62 0 0 0-1.84 1.86A27.25 27.25 0 0 0 2 12a27.25 27.25 0 0 0 .42 4.81 2.62 2.62 0 0 0 1.84 1.86c1.62.43 7.74.43 7.74.43s6.12 0 7.74-.43a2.62 2.62 0 0 0 1.84-1.86A27.25 27.25 0 0 0 22 12a27.25 27.25 0 0 0-.42-4.81Z"></path><path class="play" d="M10 15.05v-6.1L15.3 12 10 15.05Z"></path></svg>
+                <span>SpinoSync</span>
+              </a>
+            </div>
+          </div>
+          <div class="scroll-meter" aria-hidden="true"><span></span></div>
+        </div>
+      </section>
+
+      <section class="section intro-band" id="work">
+        <div class="section-grid">
+          <div>
+            <p class="section-kicker">Portfolio</p>
+            <h2>Anime edits with pace, impact, and clean story energy.</h2>
+          </div>
+          <p>RAHAT creates scroll-stopping edits for anime fans and digital audiences, combining timing, sound design, AI-assisted workflows, and a creator's eye for what people replay.</p>
+        </div>
+      </section>
+
+      <section class="section work-strip" aria-label="Featured work areas">
+        <article class="work-card tilt-card" data-accent="red"><span>01</span><h3>Video Editing</h3><p>Fast cuts, dramatic beats, transitions, velocity edits, and polished short-form visuals.</p><strong>AMV / Shorts / Sync</strong></article>
+        <article class="work-card tilt-card" data-accent="cyan"><span>02</span><h3>Content Creation</h3><p>Channel-first ideas for posts, shorts, thumbnails, hooks, and audience retention.</p><strong>Hooks / Retention / Style</strong></article>
+        <article class="work-card tilt-card" data-accent="gold"><span>03</span><h3>AI Workflow</h3><p>Using AI tools to speed up concepts, captions, visual direction, and creative production.</p><strong>Concept / Generate / Polish</strong></article>
+      </section>
+
+      <section class="section skills-panel" id="skills">
+        <div class="panel-copy">
+          <p class="section-kicker">Creator Stack</p>
+          <h2>Built for edits that feel alive.</h2>
+          <p>Every project starts with rhythm: the moment to hold, the frame to cut, the sound to hit, and the feeling the viewer should leave with.</p>
+        </div>
+        <div class="skill-list" aria-label="Skills">
+          <span class="magnetic">Anime AMV Editing</span><span class="magnetic">Shorts Strategy</span><span class="magnetic">AI Creative Tools</span><span class="magnetic">Motion Timing</span><span class="magnetic">Sound Sync</span><span class="magnetic">Visual Storytelling</span>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div>
+          <p class="section-kicker">Channel</p>
+          <h2>Watch the work on SpinoSync.</h2>
+          <p>Follow RAHAT's edits, experiments, and anime content on YouTube.</p>
+        </div>
+        <a class="channel-button magnetic" href="https://www.youtube.com/@SpinoSync" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19a2.62 2.62 0 0 0-1.84-1.86C18.12 4.9 12 4.9 12 4.9s-6.12 0-7.74.43a2.62 2.62 0 0 0-1.84 1.86A27.25 27.25 0 0 0 2 12a27.25 27.25 0 0 0 .42 4.81 2.62 2.62 0 0 0 1.84 1.86c1.62.43 7.74.43 7.74.43s6.12 0 7.74-.43a2.62 2.62 0 0 0 1.84-1.86A27.25 27.25 0 0 0 22 12a27.25 27.25 0 0 0-.42-4.81Z"></path><path class="play" d="M10 15.05v-6.1L15.3 12 10 15.05Z"></path></svg>
+          <span>Visit SpinoSync</span>
+        </a>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
